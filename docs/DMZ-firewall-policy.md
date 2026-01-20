@@ -12,22 +12,22 @@ This document describes the firewall behavior for the DMZ network used in the la
 
 ## Policy Summary
 
-- **DMZ → LAN:** Blocked at the Monitoring VM using nftables (DOCKER-USER chain).
-- **DMZ → WAN:** Allowed via NAT on the Monitoring VM.
-- **DMZ → DMZ:** Allowed within 172.16.50.0/24.
-- **LAN → DMZ:** Allowed only via OPNsense; no direct routing via the Monitoring VM.
+- **DMZ to LAN:** Blocked at the Monitoring VM using nftables (DOCKER-USER chain).
+- **DMZ to WAN:** Allowed via NAT on the Monitoring VM.
+- **DMZ to DMZ:** Allowed within 172.16.50.0/24.
+- **LAN to DMZ:** Allowed only via OPNsense; no direct routing via the Monitoring VM.
 - **Containers:** Docker DMZ containers are isolated from the LAN using explicit DROP rules.
 
 ## Implementation Details
 
 The following nftables rules are applied on the Monitoring VM:
 
-- Drop DMZ → LAN traffic:
+- Drop DMZ to LAN traffic:
   - `ip saddr 172.16.50.0/24 ip daddr 192.168.10.0/24 drop`
 
-These rules are installed in the `DOCKER-USER` chain (via iptables-nft) so they apply to container traffic before Docker’s own forwarding rules.
+These rules are installed in the `DOCKER-USER` chain (via iptables-nft) so they apply to container traffic before Docker's own forwarding rules.
 
-## Persistence
+## Adding Persistence
 
 The nftables ruleset is saved to:
 

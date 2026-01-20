@@ -76,7 +76,10 @@ This gave the DMZ a real service to test firewall rules and to practice offering
 
 Screenshots used:
 
+DMZ Interface
 - ![DMZ Interface](../captures/Overall%20Lab%20Screenshots/Dashboard_in_OPNsense.png)
+
+DMZ Firewall Rules
 - ![DMZ Firewall Rules](../captures/Overall%20Lab%20Screenshots/DMZ_Firewall_Rules.png)
 
 The OPNsense DMZ interface was configured with:
@@ -140,7 +143,10 @@ This helped confirm:
 
 Screenshots used:
 
+OpenVAS Dashboard
 - ![OpenVAS Dashboard](../captures/Overall%20Lab%20Screenshots/Dashboard_in_OpenVAS.png)
+
+Scan Reports
 - ![Scan Reports](../captures/Overall%20Lab%20Screenshots/VM-Router2_ScanReport_in_OpenVAS.png)
 
 OpenVAS was used to scan:

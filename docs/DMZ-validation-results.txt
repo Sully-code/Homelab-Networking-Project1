@@ -9,14 +9,14 @@ sudo nft list ruleset | grep -A2 "172.16.50"
 
 ## Connectivity tests (from dmz-debug container)
 
-# DMZ → LAN (blocked)
+# DMZ to LAN (blocked)
 ping 192.168.10.11
   0 packets received, 100% packet loss
 
-# DMZ → WAN (allowed)
+# DMZ to WAN (allowed)
 ping 8.8.8.8
   replies received, 0% packet loss
 
-# DMZ → DMZ (allowed)
+# DMZ to DMZ (allowed)
 ping 172.16.50.10
   replies received, 0% packet loss

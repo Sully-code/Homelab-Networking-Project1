@@ -102,15 +102,17 @@ This caused a brief interruption in traffic to any networks that were reachable 
 
 BGP expected behavior:
 
-- BGP sessions between R1 and its neighbors dropped
-- R2 and R3 maintained their BGP relationship
-- Routes learned from R1 were withdrawn
-- The network converged around the missing router
+- BGP sessions between R1 and its neighbors drop
+- R2 and R3 maintain their BGP relationship
+- Routes learned from R1 withdrawn
+- The network converges around the missing router
 
 The BGP summary files captured the exact state transitions:
 
 - [Router 2's BGP Summary](../captures/Network%20Outage/BGP%20Summary%20R2.txt)
 - [Router 3's BGP Summary](../captures/Network%20Outage/BGP%20Summary%20R3.txt)
+
+I believe the BGP relationship between R2 and R3 was active but never established. However, R1 and R2 had a BGP relationship. 
 
 ### Recovery
 

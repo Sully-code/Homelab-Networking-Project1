@@ -30,11 +30,11 @@ The project evolved over time as I learned more, fixed issues, and expanded the 
 
 ### Initial topology
 
-![Initial Topology](../Proj1_Routing/diagrams/day1-topology.drawio.png)
+![Initial Topology](diagrams/day1-topology.drawio.png)
 
 ### Final topology
 
-![Final Topology](../Proj1_Routing/diagrams/Project%201%20Final%20Topology.drawio.png)
+![Final Topology](diagrams/Project%201%20Final%20Topology.drawio.png)
 
 The final topology includes:
 

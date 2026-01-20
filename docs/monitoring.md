@@ -40,10 +40,19 @@ I was hoping to create a realistic operations environment.
 
 Screenshots used:
 
+LibreNMS Dashboard
 - ![LibreNMS Dashboard](../captures/Overall%20Lab%20Screenshots/Dashboard_in_LibreNMS.png)
+
+All Devices Monitored
 - ![All Devices Monitored](../captures/Overall%20Lab%20Screenshots/Monitored%20Devices_in_LibreNMS.png)
+
+Router 3's Ports
 - ![Router 3 Ports](../captures/Overall%20Lab%20Screenshots/Router3_Ports_in_LibreNMS.png)
+
+Router 1's Alert History
 - ![Router 1 Alert History](../captures/Overall%20Lab%20Screenshots/Router1_AlertHistory_in_LibreNMS.png)
+
+OPNsense's ARP Table
 - ![OPNsense ARP Table](../captures/Overall%20Lab%20Screenshots/OPNsense_ARPTable_in_LibreNMS.png)
 
 LibreNMS provided:

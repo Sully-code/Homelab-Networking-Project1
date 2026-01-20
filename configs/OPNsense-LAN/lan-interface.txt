@@ -1,0 +1,24 @@
+OPNsense LAN Interface Configuration
+------------------------------------
+
+Interface Name: LAN
+Interface Type: Virtual NIC (assigned to VirtualBox Host-Only Adapter)
+
+IP Address: 192.168.10.1/24
+Subnet: 192.168.10.0/24
+Gateway: None (LAN acts as the default gateway for management devices)
+
+VLAN Tagging: None (untagged)
+Switch Port Mode: Access VLAN 10
+Connected Path:
+  VirtualBox Host-Only Adapter
+    → GNS3 Cloud Node
+    → Open vSwitch (OVS) port eth0 (tag=10)
+
+DHCP Server: Disabled (unless manually enabled)
+DNS: Uses OPNsense system DNS settings
+
+Purpose:
+  - Management gateway for routers (eth0.10)
+  - Management gateway for Monitoring VM and OpenVAS VM
+  - Entry point for all VLAN 10 traffic into the firewall

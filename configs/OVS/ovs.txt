@@ -1,0 +1,57 @@
+8361c9a0-7ffa-4d7b-935b-eb7003518b7d
+    Bridge br1
+        datapath_type: netdev
+        Port br1
+            Interface br1
+                type: internal
+    Bridge br3
+        datapath_type: netdev
+        Port br3
+            Interface br3
+                type: internal
+    Bridge br2
+        datapath_type: netdev
+        Port br2
+            Interface br2
+                type: internal
+    Bridge br0
+        datapath_type: netdev
+        Port eth7
+            Interface eth7
+        Port eth10
+            Interface eth10
+        Port eth15
+            Interface eth15
+        Port eth0
+            tag: 10
+            Interface eth0
+        Port br0
+            Interface br0
+                type: internal
+        Port eth2
+            trunks: [10, 20]
+            Interface eth2
+        Port eth8
+            Interface eth8
+        Port eth3
+            trunks: [10, 20]
+            Interface eth3
+        Port eth6
+            Interface eth6
+        Port eth5
+            Interface eth5
+        Port eth14
+            Interface eth14
+        Port eth13
+            Interface eth13
+        Port eth9
+            Interface eth9
+        Port eth4
+            Interface eth4
+        Port eth1
+            trunks: [10, 20]
+            Interface eth1
+        Port eth12
+            Interface eth12
+        Port eth11
+            Interface eth11

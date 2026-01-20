@@ -1,0 +1,21 @@
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-01-16 19:07 -0500
+Nmap scan report for 192.168.10.101
+Host is up (0.0028s latency).
+Not shown: 997 closed tcp ports (reset)
+PORT     STATE SERVICE
+22/tcp   open  ssh
+| ssh-hostkey: 
+|   256 6a:d4:94:73:26:f6:f3:fc:19:c3:29:1a:1b:dd:58:cf (ECDSA)
+|_  256 62:6f:2d:61:bc:07:6c:18:ca:53:c3:35:ed:15:50:e7 (ED25519)
+80/tcp   open  http
+| http-robots.txt: 1 disallowed entry 
+|_/
+| http-title: LibreNMS
+|_Requested resource was http://192.168.10.101/login
+8000/tcp open  http-alt
+| http-title: Home | NetBox
+|_Requested resource was /login/?next=/
+|_http-cors: GET POST PUT DELETE OPTIONS PATCH
+MAC Address: 08:00:27:E1:FE:FF (Oracle VirtualBox virtual NIC)
+
+Nmap done: 1 IP address (1 host up) scanned in 9.23 seconds

@@ -1,0 +1,7 @@
+SYN: nmap -sS <IP>
+
+Services: nmap -sV <IP>
+
+OS detection: nmap -O <IP>
+
+Script scan: nmap -sC <IP>

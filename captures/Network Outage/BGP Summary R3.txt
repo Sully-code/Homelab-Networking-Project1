@@ -1,0 +1,23 @@
+
+IPv4 Unicast Summary (VRF default):
+BGP router identifier 3.3.3.3, local AS number 65003 vrf-id 0
+BGP table version 1
+RIB entries 1, using 96 bytes of memory
+Peers 1, using 20 KiB of memory
+
+Neighbor        V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc
+10.0.0.5        4      65002         0         0        0    0    0    never       Active        0 N/A
+
+Total number of neighbors 1
+vyos@r3:~$ show bgp summary
+
+IPv4 Unicast Summary (VRF default):
+BGP router identifier 3.3.3.3, local AS number 65003 vrf-id 0
+BGP table version 1
+RIB entries 1, using 96 bytes of memory
+Peers 1, using 20 KiB of memory
+
+Neighbor        V         AS   MsgRcvd   MsgSent   TblVer  InQ OutQ  Up/Down State/PfxRcd   PfxSnt Desc
+10.0.0.5        4      65002         0         0        0    0    0    never       Active        0 N/A
+
+Total number of neighbors 1

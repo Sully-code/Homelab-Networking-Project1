@@ -1,0 +1,223 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36 Edg/143.0.0.0" version="29.3.0">
+  <diagram name="Page-1" id="EOFCMmTmVMJeKtY-g4mk">
+    <mxGraphModel dx="1657" dy="832" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="R1" vertex="1">
+          <mxGeometry height="40" width="90" x="150" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="R2" vertex="1">
+          <mxGeometry height="40" width="90" x="390" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="R3" vertex="1">
+          <mxGeometry height="40" width="90" x="670" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Routing Switch (GNS3 Ethernet Switch)" vertex="1">
+          <mxGeometry height="40" width="90" x="390" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-6" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="490" y="159" as="sourcePoint" />
+            <mxPoint x="650" y="159" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-7" connectable="0" parent="4O2BMywD-XU7_W-cNKl_-6" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="OSPF Area 0" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-8" connectable="0" parent="4O2BMywD-XU7_W-cNKl_-6" style="edgeLabel;resizable=0;html=1;;align=left;verticalAlign=bottom;" value="Untagged" vertex="1">
+          <mxGeometry relative="1" x="-1" as="geometry">
+            <mxPoint x="60" y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-9" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="380" y="149.5" as="sourcePoint" />
+            <mxPoint x="260" y="150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-10" connectable="0" parent="4O2BMywD-XU7_W-cNKl_-9" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="Untagged" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="10" y="-19" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-11" connectable="0" parent="4O2BMywD-XU7_W-cNKl_-9" style="edgeLabel;resizable=0;html=1;;align=left;verticalAlign=bottom;" value="OSPF Area 0" vertex="1">
+          <mxGeometry relative="1" x="-1" as="geometry">
+            <mxPoint x="-80" y="20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-12" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="434.5" y="180" as="sourcePoint" />
+            <mxPoint x="434.5" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-13" connectable="0" parent="4O2BMywD-XU7_W-cNKl_-12" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="Untagged" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-14" connectable="0" parent="4O2BMywD-XU7_W-cNKl_-12" style="edgeLabel;resizable=0;html=1;;align=left;verticalAlign=bottom;" value="OSPF Area 0" vertex="1">
+          <mxGeometry relative="1" x="-1" as="geometry">
+            <mxPoint x="-70" y="40" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Open vSwitch (OVS)&lt;div&gt;eth0 = Access VLAN 10&lt;/div&gt;&lt;div&gt;eth1/2/3 = Trunk 10.20&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="137.5" x="370" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-18" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="90" width="130" x="370" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-16" parent="4O2BMywD-XU7_W-cNKl_-18" style="rounded=0;whiteSpace=wrap;html=1;" value="GNS3 Cloud (Host-Only)" vertex="1">
+          <mxGeometry height="60" width="120" x="5" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-17" parent="4O2BMywD-XU7_W-cNKl_-18" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Management Plane (VLAN 10)" vertex="1">
+          <mxGeometry height="30" width="130" as="geometry" />
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="OPNsense LAN&amp;nbsp;&lt;div&gt;192.168.10.1&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="210" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Windows Host&lt;div&gt;192.168.10.2&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="520" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Monitoring VM&amp;nbsp;&lt;div&gt;192.168.10.167&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="210" y="950" as="geometry" />
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="OpenVAS VM&lt;div&gt;192.168.10.x (not powered on yet)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="520" y="950" as="geometry" />
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-23" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="VLAN 10 - Management" vertex="1">
+          <mxGeometry height="30" width="150" x="533.75" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="VLAN 20 - Data (future hosts)" vertex="1">
+          <mxGeometry height="30" width="160" x="523.75" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-25" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="330" y="480" as="sourcePoint" />
+            <mxPoint x="200" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-26" connectable="0" parent="4O2BMywD-XU7_W-cNKl_-25" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="trunk VLAN 10/20" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-27" connectable="0" parent="4O2BMywD-XU7_W-cNKl_-25" style="edgeLabel;resizable=0;html=1;;align=left;verticalAlign=bottom;" value="OVS eth1" vertex="1">
+          <mxGeometry relative="1" x="-1" as="geometry" />
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-28" connectable="0" parent="4O2BMywD-XU7_W-cNKl_-25" style="edgeLabel;resizable=0;html=1;;align=right;verticalAlign=bottom;" value="R1 eth0" vertex="1">
+          <mxGeometry relative="1" x="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-29" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="440.25" y="460" as="sourcePoint" />
+            <mxPoint x="440" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-30" connectable="0" parent="4O2BMywD-XU7_W-cNKl_-29" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="trunk VLAN 10/20" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-31" connectable="0" parent="4O2BMywD-XU7_W-cNKl_-29" style="edgeLabel;resizable=0;html=1;;align=left;verticalAlign=bottom;" value="OVS eth2" vertex="1">
+          <mxGeometry relative="1" x="-1" as="geometry">
+            <mxPoint y="20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-32" connectable="0" parent="4O2BMywD-XU7_W-cNKl_-29" style="edgeLabel;resizable=0;html=1;;align=right;verticalAlign=bottom;" value="R2 eth0" vertex="1">
+          <mxGeometry relative="1" x="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-33" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="540" y="480" as="sourcePoint" />
+            <mxPoint x="683.75" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-34" connectable="0" parent="4O2BMywD-XU7_W-cNKl_-33" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" value="trunk VLAN 10/20" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-35" connectable="0" parent="4O2BMywD-XU7_W-cNKl_-33" style="edgeLabel;resizable=0;html=1;;align=left;verticalAlign=bottom;" value="OVS eth3" vertex="1">
+          <mxGeometry relative="1" x="-1" as="geometry" />
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-36" connectable="0" parent="4O2BMywD-XU7_W-cNKl_-33" style="edgeLabel;resizable=0;html=1;;align=right;verticalAlign=bottom;" value="R3 eth0" vertex="1">
+          <mxGeometry relative="1" x="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-38" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="438" y="990" as="sourcePoint" />
+            <mxPoint x="438.25" y="740" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-39" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Access VLAN 10" vertex="1">
+          <mxGeometry height="30" width="60.63" x="410" y="1000" as="geometry" />
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-40" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points" />
+            <mxPoint x="440" y="990" as="sourcePoint" />
+            <mxPoint x="507.5" y="990" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-41" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points" />
+            <mxPoint x="440" y="990" as="sourcePoint" />
+            <mxPoint x="360" y="990" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-42" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points" />
+            <mxPoint x="440" y="819.5" as="sourcePoint" />
+            <mxPoint x="360" y="819.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-43" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points" />
+            <mxPoint x="440" y="819.5" as="sourcePoint" />
+            <mxPoint x="500" y="820" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-46" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Cloud eth0" vertex="1">
+          <mxGeometry height="30" width="62.5" x="461.25" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-47" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;" value="Routing Plane (OSPF Area 0)" vertex="1">
+          <mxGeometry height="290" width="830" x="10" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-48" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;" value="Switching Plan" vertex="1">
+          <mxGeometry height="160" width="830" x="10" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-51" edge="1" parent="4O2BMywD-XU7_W-cNKl_-48" style="shape=flexArrow;endArrow=classic;startArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;endWidth=26;startWidth=26;width=39;" value="">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="430" y="197.99" as="sourcePoint" />
+            <mxPoint x="431.52" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-45" parent="4O2BMywD-XU7_W-cNKl_-48" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="OVS eth0" vertex="1">
+          <mxGeometry height="30" width="60" x="460" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-44" edge="1" parent="4O2BMywD-XU7_W-cNKl_-48" style="endArrow=classic;startArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="420.17999999999995" y="190" as="sourcePoint" />
+            <mxPoint x="420" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-52" edge="1" parent="4O2BMywD-XU7_W-cNKl_-48" style="endArrow=classic;startArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="430.17999999999995" y="190" as="sourcePoint" />
+            <mxPoint x="430" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-53" edge="1" parent="4O2BMywD-XU7_W-cNKl_-48" style="endArrow=classic;startArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="440.17999999999995" y="190" as="sourcePoint" />
+            <mxPoint x="440" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4O2BMywD-XU7_W-cNKl_-50" parent="1" style="swimlane;horizontal=0;whiteSpace=wrap;html=1;" value="Management Plane (VLAN 10)" vertex="1">
+          <mxGeometry height="410" width="830" x="10" y="630" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

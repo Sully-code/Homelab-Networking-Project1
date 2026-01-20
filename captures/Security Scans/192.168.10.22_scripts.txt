@@ -1,0 +1,13 @@
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-01-16 19:09 -0500
+Nmap scan report for 192.168.10.22
+Host is up (0.017s latency).
+Not shown: 998 closed tcp ports (reset)
+PORT    STATE SERVICE
+22/tcp  open  ssh
+| ssh-hostkey: 
+|   256 26:a6:d6:6d:9b:51:00:9e:d1:5a:02:c2:96:23:84:75 (ECDSA)
+|_  256 7d:d3:c6:62:22:a2:e1:a9:70:7d:51:07:ee:bf:c3:50 (ED25519)
+179/tcp open  bgp
+MAC Address: 0C:F8:48:C7:00:00 (Unknown)
+
+Nmap done: 1 IP address (1 host up) scanned in 9.50 seconds

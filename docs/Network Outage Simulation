@@ -1,0 +1,158 @@
+###Overview
+This test simulated a network outage by shutting down the Open vSwitch node that connects Router 3 to the rest of the topology. The goal was to observe:
+
+    How traffic behaved during the outage (via iperf3)
+
+    How routing protocols reacted (OSPF and BGP)
+
+    What packet‑level behavior occurred on the inter‑router link (via Wireshark)
+
+The test successfully captured a full outage and recovery cycle.
+
+###Topology Context
+    Router 2 (AS 65002) peers with:
+
+        Router 1 (AS 65001) — stable BGP session
+
+        Router 3 (AS 65003) — intended BGP session, but never established
+
+    Router 3 (AS 65003) peers only with Router 2
+
+    Traffic path: Host → Router 2 → Router 3 → Host
+    (iperf3 server running behind Router 3)
+
+    Failure point: Open vSwitch node between Router 3 and the rest of the network
+
+###Routing Behavior
+##BGP Summary – Router 2
+Code
+        Neighbor 10.0.0.1 (AS 65001) – Established, stable
+        Neighbor 10.0.0.6 (AS 65003) – Active, never established
+Router 2 consistently showed:
+
+    A healthy BGP session with Router 1
+
+    A never‑established BGP session with Router 3
+
+        State remained Active
+
+        No messages exchanged
+
+        No prefixes received
+
+This means BGP was not participating in the outage, because the R2↔R3 BGP session was never up.
+
+##BGP Summary – Router 3
+Code
+        Neighbor 10.0.0.5 (AS 65002) – Active, never established
+Router 3 mirrored Router 2:
+
+    No BGP session ever formed
+
+    No prefixes exchanged
+
+    No BGP messages visible in captures
+
+Again, this confirms that only OSPF was active on the R2↔R3 link.
+
+##OSPF Behavior
+Wireshark captured:
+
+    Continuous OSPF Hello packets between Router 2 and Router 3 during normal operation
+
+    Immediate cessation of OSPF traffic when the switch went down
+
+    No LSAs or other control traffic after the link loss (expected for a hard link failure)
+
+This is consistent with a sudden physical link loss.
+
+###Traffic Behavior (iperf3)
+#Before the outage
+Throughput was stable between 130–185 Mbit/s, with normal variation.
+
+Example:
+
+Code
+[  5] 101.00-102.00 sec  22.4 MBytes   188 Mbits/sec
+[  5] 105.00-106.00 sec  21.2 MBytes   178 Mbits/sec
+#Outage event
+At the moment the switch was shut down:
+
+Code
+[  5] 108.00-109.00 sec  0.00 Bytes  0.00 bits/sec
+Traffic dropped to zero and remained at zero for the entire duration of the outage.
+
+This continued for ~60 seconds (depending on the test window):
+
+Code
+0.00 Bytes  0.00 bits/sec
+...
+0.00 Bytes  0.00 bits/sec
+###Recovery
+When the switch was brought back online:
+
+Code
+[  5] 169.00-170.00 sec  1.65 MBytes  13.8 Mbits/sec
+[  5] 170.00-171.00 sec  18.0 MBytes  151 Mbits/sec
+Traffic resumed immediately and returned to normal throughput levels.
+
+###Packet Capture (Wireshark)
+The capture on the Router 2 ↔ Router 3 link showed:
+
+Normal operation
+Frequent OSPF Hello packets
+
+Occasional ARP traffic
+
+Regular data packets from iperf3
+
+During outage
+All traffic ceased instantly
+
+No OSPF Hellos
+
+No ARP
+
+No retransmissions or retries (expected for a hard link cut)
+
+After recovery
+OSPF Hellos resumed
+
+ARP requests appeared as hosts refreshed neighbor tables
+
+iperf3 traffic resumed
+
+###Key Findings
+1. The outage behaved like a real physical link failure
+The switch shutdown caused an immediate loss of connectivity, identical to a cable pull or switch crash.
+
+2. OSPF reacted instantly
+Neighbor adjacency dropped the moment the link disappeared.
+
+3. BGP did not participate
+The BGP session between Router 2 and Router 3 was never established, so no BGP flapping occurred.
+
+4. Traffic loss was total and immediate
+iperf3 showed a clean drop to zero throughput with no partial delivery.
+
+5. Recovery was fast and clean
+Once the switch came back:
+
+OSPF adjacency re‑formed
+
+ARP tables refreshed
+
+iperf3 traffic resumed without manual intervention
+
+###Conclusion
+This outage simulation successfully demonstrated:
+
+How a downstream switch failure impacts routing and traffic
+
+How OSPF responds to sudden link loss
+
+How application traffic behaves during a hard outage
+
+How quickly the network recovers once the path is restored
+
+The captures provide a complete picture of the event and can be reused for documentation, training, or further analysis.

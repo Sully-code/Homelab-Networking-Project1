@@ -1,0 +1,109 @@
+Packet Capture Analysis Report
+1. Overview
+This report summarizes the packet captures taken across a three‑router VyOS 1.5 network. Captures were performed on:
+
+The R1–R2 transit link
+
+The R2–R3 transit link
+
+The VLAN trunk connecting all routers through Open vSwitch
+
+The goal was to observe steady‑state protocol behavior for OSPF, BGP, VLANs, ARP, and routed ICMP traffic.
+
+2. OSPF Observations
+Filter used: ospf
+
+What was captured
+Continuous OSPF Hello packets exchanged between routers
+
+Destination multicast address 224.0.0.5 (AllSPFRouters)
+
+Router IDs visible in Hello packets
+
+What was not captured
+Database Description (DD) packets
+
+Link State Requests (LSR)
+
+Link State Updates (LSU)
+
+Reason
+The OSPF adjacencies were already fully established before the capture began. In steady state, OSPF only transmits periodic Hello packets unless a topology change or adjacency reset occurs.
+
+3. BGP Observations
+Filter used: tcp.port == 179
+
+What was captured
+BGP KEEPALIVE messages exchanged at regular intervals
+
+TCP ACKs maintaining the session
+
+Evidence of a stable, established BGP session
+
+What was not captured
+BGP OPEN messages
+
+BGP UPDATE messages (beyond initial convergence)
+
+BGP NOTIFICATION messages
+
+Reason
+The BGP sessions were already established and no routing changes occurred during the capture. In steady state, BGP only sends KEEPALIVEs to maintain the session.
+
+4. VLAN Trunk Observations
+Filter used: vlan
+
+What was captured
+802.1Q VLAN‑tagged frames for VLAN 10 and VLAN 20
+
+ARP traffic from all routers
+
+ICMP echo and reply traffic
+
+mDNS multicast traffic (normal background L2 chatter)
+
+Interpretation
+The VLAN trunk is functioning correctly, carrying all broadcast and multicast traffic for both VLANs. Tagged frames confirm proper trunk configuration.
+
+5. ARP Observations
+Filter used: arp
+
+What was captured
+ARP Requests: “Who has X? Tell Y”
+
+ARP Replies: “X is at <MAC>”
+
+ARP exchanges from all routers across both VLANs
+
+Interpretation
+ARP resolution is working as expected. Each router successfully resolved MAC addresses for peers within the same VLAN.
+
+6. ICMP Observations
+Filter used: icmp
+
+What was captured
+ICMP Echo Requests and Echo Replies
+
+Routed ICMP traffic across both transit links
+
+TTL decrement visible hop‑by‑hop
+
+VLAN‑tagged ICMP on the trunk
+
+Interpretation
+End‑to‑end routing is functioning correctly. ICMP flows demonstrate proper forwarding across the core and between VLANs.
+
+7. Overall Assessment
+The packet captures reflect a fully converged and stable network:
+
+OSPF adjacencies are established and healthy
+
+BGP sessions are stable and exchanging KEEPALIVEs
+
+VLAN trunking is correctly tagging and forwarding traffic
+
+ARP resolution is functioning across all VLANs
+
+ICMP routing works across both transit links and VLANs
+
+Although initial OSPF and BGP session‑formation packets were not captured (due to the protocols already being established), the steady‑state behavior confirms correct configuration and operation of the network.

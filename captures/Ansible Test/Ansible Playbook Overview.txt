@@ -1,0 +1,61 @@
+#This document overviews the Ansible playbooks used and their purposes. 
+
+1. Connectivity Validation (ping.yml)
+
+- A simple playbook that verifies SSH reachability to all routers.
+
+- This ensures Ansible can successfully authenticate and execute commands
+
+2. Configuration Backups (backup.yml)
+
+Pulls the running configuration from each VyOS router and stores it locally.
+
+This is essential for:
+
+- Change tracking
+
+- Disaster recovery
+
+- Version control
+
+Backups are one of the most important automation tasks in any network environment. Backups helped me quickly configure my new VyOS routers when I switched versions. 
+
+3. Login Banner Deployment (banner.yml)
+
+Pushes standardized login banners to all routers, including:
+
+- Pre‑login banner
+
+- Post‑login banner
+
+This demonstrates:
+
+- Multi‑device configuration pushes
+
+- Consistent security messaging
+
+- Configs that don't break the device if ran multiple times
+
+4. Hostname Enforcement (hostname.yml)
+
+Ensures each router’s hostname matches the name defined in the Ansible inventory
+
+This exhibits:
+
+- Source‑of‑truth driven automation
+
+- Consistency across devices
+
+5. SNMP + Syslog Configuration (snmp.yml, syslog.yml)
+
+These playbooks configure:
+
+- SNMP community strings
+
+- Syslog server settings
+
+This ties into the monitoring work done earlier in the sprint (LibreNMS + syslog)
+
+6. NTP (Not Implemented)
+
+The VyOS image used in this lab does not include the system ntp or system time. Because of this, NTP automation was intentionally skipped.

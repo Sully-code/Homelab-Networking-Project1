@@ -1,0 +1,92 @@
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-01-16 18:52 -0500
+Nmap scan report for 192.168.10.1
+Host is up (0.0010s latency).
+Not shown: 995 filtered tcp ports (no-response)
+PORT    STATE SERVICE    VERSION
+22/tcp  open  ssh        OpenSSH 10.2 (protocol 2.0)
+53/tcp  open  tcpwrapped
+80/tcp  open  http       OPNsense
+199/tcp open  smux       Linux SNMP multiplexer
+443/tcp open  ssl/https  OPNsense
+2 services unrecognized despite returning data. If you know the service/version, please submit the following fingerprints at https://nmap.org/cgi-bin/submit.cgi?new-service :
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port80-TCP:V=7.98%I=7%D=1/16%Time=696ACF43%P=i686-pc-windows-windows%r(
+SF:GetRequest,94,"HTTP/1\.0\x20301\x20Moved\x20Permanently\r\nLocation:\x2
+SF:0https:///\r\nContent-Length:\x200\r\nConnection:\x20close\r\nDate:\x20
+SF:Fri,\x2016\x20Jan\x202026\x2023:52:34\x20GMT\r\nServer:\x20OPNsense\r\n
+SF:\r\n")%r(HTTPOptions,94,"HTTP/1\.0\x20301\x20Moved\x20Permanently\r\nLo
+SF:cation:\x20https:///\r\nContent-Length:\x200\r\nConnection:\x20close\r\
+SF:nDate:\x20Fri,\x2016\x20Jan\x202026\x2023:52:34\x20GMT\r\nServer:\x20OP
+SF:Nsense\r\n\r\n")%r(RTSPRequest,136,"HTTP/1\.0\x20400\x20Bad\x20Request\
+SF:r\nContent-Type:\x20text/html\r\nContent-Length:\x20162\r\nConnection:\
+SF:x20close\r\nDate:\x20Fri,\x2016\x20Jan\x202026\x2023:52:34\x20GMT\r\nSe
+SF:rver:\x20OPNsense\r\n\r\n<!DOCTYPE\x20html>\n<html\x20lang=\"en\">\n\x2
+SF:0<head>\n\x20\x20<meta\x20charset=\"UTF-8\"\x20/>\n\x20\x20<title>400\x
+SF:20Bad\x20Request</title>\n\x20</head>\n\x20<body>\n\x20\x20<h1>400\x20B
+SF:ad\x20Request</h1>\n\x20</body>\n</html>\n")%r(FourOhFourRequest,B3,"HT
+SF:TP/1\.0\x20301\x20Moved\x20Permanently\r\nLocation:\x20https:///nice%20
+SF:ports%2C/Trinity\.txt\.bak\r\nContent-Length:\x200\r\nConnection:\x20cl
+SF:ose\r\nDate:\x20Fri,\x2016\x20Jan\x202026\x2023:52:39\x20GMT\r\nServer:
+SF:\x20OPNsense\r\n\r\n")%r(GenericLines,136,"HTTP/1\.0\x20400\x20Bad\x20R
+SF:equest\r\nContent-Type:\x20text/html\r\nContent-Length:\x20162\r\nConne
+SF:ction:\x20close\r\nDate:\x20Fri,\x2016\x20Jan\x202026\x2023:52:39\x20GM
+SF:T\r\nServer:\x20OPNsense\r\n\r\n<!DOCTYPE\x20html>\n<html\x20lang=\"en\
+SF:">\n\x20<head>\n\x20\x20<meta\x20charset=\"UTF-8\"\x20/>\n\x20\x20<titl
+SF:e>400\x20Bad\x20Request</title>\n\x20</head>\n\x20<body>\n\x20\x20<h1>4
+SF:00\x20Bad\x20Request</h1>\n\x20</body>\n</html>\n")%r(DNSVersionBindReq
+SF:TCP,136,"HTTP/1\.0\x20400\x20Bad\x20Request\r\nContent-Type:\x20text/ht
+SF:ml\r\nContent-Length:\x20162\r\nConnection:\x20close\r\nDate:\x20Fri,\x
+SF:2016\x20Jan\x202026\x2023:52:43\x20GMT\r\nServer:\x20OPNsense\r\n\r\n<!
+SF:DOCTYPE\x20html>\n<html\x20lang=\"en\">\n\x20<head>\n\x20\x20<meta\x20c
+SF:harset=\"UTF-8\"\x20/>\n\x20\x20<title>400\x20Bad\x20Request</title>\n\
+SF:x20</head>\n\x20<body>\n\x20\x20<h1>400\x20Bad\x20Request</h1>\n\x20</b
+SF:ody>\n</html>\n");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port443-TCP:V=7.98%T=SSL%I=7%D=1/16%Time=696ACF49%P=i686-pc-windows-win
+SF:dows%r(GetRequest,90A,"HTTP/1\.0\x20200\x20OK\r\nSet-Cookie:\x20PHPSESS
+SF:ID=7c3a9f31f386591110f28f7d335a1a12;\x20path=/;\x20secure;\x20HttpOnly;
+SF:\x20SameSite=Lax\r\nSet-Cookie:\x20PHPSESSID=7c3a9f31f386591110f28f7d33
+SF:5a1a12;\x20path=/;\x20secure;\x20HttpOnly\r\nExpires:\x20Thu,\x2019\x20
+SF:Nov\x201981\x2008:52:00\x20GMT\r\nCache-Control:\x20no-store,\x20no-cac
+SF:he,\x20must-revalidate\r\nPragma:\x20no-cache\r\nContent-Security-Polic
+SF:y:\x20default-src\x20'self';\x20script-src\x20'self'\x20'unsafe-inline'
+SF:\x20'unsafe-eval';\x20style-src\x20'self'\x20'unsafe-inline'\x20'unsafe
+SF:-eval';\r\nX-Frame-Options:\x20SAMEORIGIN\r\nX-Content-Type-Options:\x2
+SF:0nosniff\r\nX-XSS-Protection:\x201;\x20mode=block\r\nReferrer-Policy:\x
+SF:20same-origin\r\nContent-type:\x20text/html;\x20charset=UTF-8\r\nConten
+SF:t-Length:\x201603\r\nConnection:\x20close\r\nDate:\x20Fri,\x2016\x20Jan
+SF:\x202026\x2023:52:40\x20GMT\r\nServer:\x20OPNsense\r\n\r\n<!doctype\x20
+SF:html>\n<html\x20lang=\"en-US\"\x20class=\"no-js\">\n\x20\x20<head>\n\n\
+SF:x20\x20\x20\x20<meta\x20charset=\"UTF-8\"\x20/>\n\x20\x20\x20\x20<meta\
+SF:x20http-equiv=\"X-UA-Compatible\"\x20content=\"IE=edge\">\n\n\x20\x20\x
+SF:20\x20<meta\x20name=\"robots\"\x20content=\"noindex,")%r(HTTPOptions,39
+SF:8,"HTTP/1\.0\x20403\x20Forbidden\r\nSet-Cookie:\x20PHPSESSID=61890adda5
+SF:f96cc5c3e32edd089d7e7e;\x20path=/;\x20secure;\x20HttpOnly;\x20SameSite=
+SF:Lax\r\nExpires:\x20Thu,\x2019\x20Nov\x201981\x2008:52:00\x20GMT\r\nCach
+SF:e-Control:\x20no-store,\x20no-cache,\x20must-revalidate\r\nPragma:\x20n
+SF:o-cache\r\nContent-type:\x20text/html;\x20charset=UTF-8\r\nContent-Leng
+SF:th:\x20553\r\nConnection:\x20close\r\nDate:\x20Fri,\x2016\x20Jan\x20202
+SF:6\x2023:52:40\x20GMT\r\nServer:\x20OPNsense\r\n\r\n<html><head><title>C
+SF:SRF\x20check\x20failed</title>\n\x20\x20\x20\x20\x20\x20\x20\x20\x20\x2
+SF:0\x20\x20<script>\n\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20
+SF:\x20\$\(\x20document\x20\)\.ready\(function\(\)\x20{\n\x20\x20\x20\x20\
+SF:x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\$\.ajaxSetup\({
+SF:\n\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\
+SF:x20'beforeSend':\x20function\(xhr\)\x20{\n\x20\x20\x20\x20\x20\x20\x20\
+SF:x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20xhr\.setRequ
+SF:estHeader\(\"X-CSRFToken\",\x20\"87Pi0i94wHpkqcfnWyJVPg\"\x20\);\n\x20\
+SF:x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20}\n\
+SF:x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20}\);\n\x
+SF:20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20}\);\n\x20\x20\x2
+SF:0\x20\x20\x20\x20\x20\x20\x20\x20\x20</script>\n\x20\x20\x20\x20\x20\x2
+SF:0\x20\x20\x20\x20\x20\x20</head>\n\x20\x20\x20\x20\x20\x20\x20\x20\x20\
+SF:x20\x20\x20\x20\x20\x20\x20\x20\x20<body>\n\x20\x20\x20\x20\x20\x20\x20
+SF:\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<p>CSRF\x20check\x20failed\
+SF:.\x20Your\x20form\x20session\x20may\x20have\x20expired,\x20or\x20you\x2
+SF:0may\x20not\x20have\x20cookies\x20enabled\.</p>\n\x20\x20\x20\x20\x20\x
+SF:20\x20\x20\x20\x20\x20\x20");
+MAC Address: 08:00:27:B2:81:9F (Oracle VirtualBox virtual NIC)
+Service Info: OSs: FreeBSD, Linux; CPE: cpe:/o:freebsd:freebsd, cpe:/o:linux:linux_kernel
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 75.14 seconds

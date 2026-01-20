@@ -1,0 +1,24 @@
+set interfaces ethernet eth0 hw-id '0c:3c:a9:4c:00:00'
+set interfaces ethernet eth0 offload gro
+set interfaces ethernet eth0 vif 10 address '192.168.10.11/24'
+set interfaces ethernet eth0 vif 20 address '192.168.20.11/24'
+set interfaces ethernet eth1 address '10.0.0.1/30'
+set interfaces ethernet eth1 hw-id '0c:3c:a9:4c:00:01'
+set interfaces ethernet eth1 offload gro
+set interfaces ethernet eth2 hw-id '0c:3c:a9:4c:00:02'
+set interfaces ethernet eth2 offload gro
+set interfaces loopback lo address '1.1.1.1/32'
+set protocols bgp address-family ipv4-unicast network 1.1.1.1/32
+set protocols bgp neighbor 10.0.0.2 address-family ipv4-unicast
+set protocols bgp neighbor 10.0.0.2 remote-as '65002'
+set protocols bgp system-as '65001'
+set protocols ospf area 0 network '10.0.0.0/30'
+set protocols ospf area 0 network '1.1.1.1/32'
+set protocols ospf parameters router-id '1.1.1.1'
+set service ntp allow-client address '127.0.0.0/8'
+set service ntp allow-client address '169.254.0.0/16'
+set service ntp allow-client address '10.0.0.0/8'
+set service ntp allow-client address '172.16.0.0/12'
+set service ntp allow-client address '192.168.0.0/16'
+set service ntp allow-client address '::1/128'
+:

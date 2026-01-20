@@ -1,0 +1,1 @@
+cookie=0x0, duration=29543.765s, table=0, n_packets=276573, n_bytes=80861673, priority=0 actions=NORMAL

@@ -1,0 +1,14 @@
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-01-16 19:11 -0500
+Nmap scan report for 192.168.10.103
+Host is up (0.0044s latency).
+Not shown: 998 closed tcp ports (reset)
+PORT     STATE SERVICE
+22/tcp   open  ssh
+| ssh-hostkey: 
+|   3072 bd:dc:fe:bd:6d:71:f5:aa:4d:c2:9b:cb:2d:da:51:34 (RSA)
+|   256 49:43:9f:0d:f5:48:46:db:6c:e2:5c:8a:d7:e6:71:ea (ECDSA)
+|_  256 16:42:0a:e9:aa:24:cf:58:87:25:ea:32:23:de:73:a8 (ED25519)
+5004/tcp open  avt-profile-1
+MAC Address: 08:00:27:09:65:64 (Oracle VirtualBox virtual NIC)
+
+Nmap done: 1 IP address (1 host up) scanned in 9.24 seconds

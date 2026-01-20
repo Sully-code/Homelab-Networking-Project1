@@ -1,0 +1,25 @@
+
+# Warning: table ip nat is managed by iptables-nft, do not touch!
+                ip saddr 172.16.50.0/24 oifname != "br-df4ed067893c" counter packets 28 bytes 2344 masquerade
+                ip saddr 172.18.0.0/16 oifname != "br-7aa90f35ffec" counter packets 3 bytes 180 masquerade
+                ip saddr 172.16.50.0/24 oifname != "br-df4ed067893c" counter packets 216 bytes 17970 masquerade
+                ip saddr 172.18.0.0/16 oifname != "br-7aa90f35ffec" counter packets 0 bytes 0 masquerade
+        }
+# Warning: table ip filter is managed by iptables-nft, do not touch!
+--
+                ip saddr 172.16.50.0/24 ip daddr 192.168.10.0/24 counter packets 0 bytes 0 drop
+        }
+
+--
+                ip saddr 172.16.50.0/24 ip daddr 192.168.10.0/24 counter packets 85 bytes 7140 drop
+        }
+
+--
+                ip saddr 172.16.50.0/24 ip daddr 192.168.10.0/24 counter packets 337 bytes 28195 drop
+        }
+
+--
+                ip daddr 172.16.50.20 iifname != "br-df4ed067893c" counter packets 0 bytes 0 drop
+                ip daddr 172.18.0.5 iifname != "br-7aa90f35ffec" counter packets 0 bytes 0 drop
+                ip daddr 172.18.0.6 iifname != "br-7aa90f35ffec" counter packets 0 bytes 0 drop
+# Warning: table ip6 nat is managed by iptables-nft, do not touch!

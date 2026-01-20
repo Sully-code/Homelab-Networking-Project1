@@ -1,0 +1,22 @@
+# DMZ Firewall Validation
+
+## nftables rule counters
+
+sudo nft list ruleset | grep -A2 "172.16.50"
+
+[ip saddr 172.16.50.0/24 ip daddr 192.168.10.0/24 counter packets 143 bytes 12121 drop]
+...
+
+## Connectivity tests (from dmz-debug container)
+
+# DMZ → LAN (blocked)
+ping 192.168.10.11
+  0 packets received, 100% packet loss
+
+# DMZ → WAN (allowed)
+ping 8.8.8.8
+  replies received, 0% packet loss
+
+# DMZ → DMZ (allowed)
+ping 172.16.50.10
+  replies received, 0% packet loss

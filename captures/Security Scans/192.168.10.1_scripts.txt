@@ -1,0 +1,20 @@
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-01-16 19:06 -0500
+Nmap scan report for 192.168.10.1
+Host is up (0.0011s latency).
+Not shown: 995 filtered tcp ports (no-response)
+PORT    STATE SERVICE
+22/tcp  open  ssh
+53/tcp  open  domain
+80/tcp  open  http
+|_http-title: Did not follow redirect to https://192.168.10.1/
+199/tcp open  smux
+443/tcp open  https
+| ssl-cert: Subject: commonName=OPNsense.internal/organizationName=OPNsense self-signed web certificate/stateOrProvinceName=Zuid-Holland/countryName=NL
+| Subject Alternative Name: DNS:OPNsense.internal
+| Not valid before: 2025-12-30T15:41:14
+|_Not valid after:  2027-01-31T15:41:14
+|_http-title: Login | OPNsense
+|_ssl-date: TLS randomness does not represent time
+MAC Address: 08:00:27:B2:81:9F (Oracle VirtualBox virtual NIC)
+
+Nmap done: 1 IP address (1 host up) scanned in 16.93 seconds

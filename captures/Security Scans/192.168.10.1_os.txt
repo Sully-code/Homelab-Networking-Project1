@@ -1,0 +1,21 @@
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-01-16 19:01 -0500
+Nmap scan report for 192.168.10.1
+Host is up (0.00070s latency).
+Not shown: 995 filtered tcp ports (no-response)
+PORT    STATE SERVICE
+22/tcp  open  ssh
+53/tcp  open  domain
+80/tcp  open  http
+199/tcp open  smux
+443/tcp open  https
+MAC Address: 08:00:27:B2:81:9F (Oracle VirtualBox virtual NIC)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: general purpose
+Running (JUST GUESSING): FreeBSD 11.X (91%)
+OS CPE: cpe:/o:freebsd:freebsd:11.2
+Aggressive OS guesses: FreeBSD 11.2-RELEASE (91%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 1 hop
+
+OS detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 12.53 seconds

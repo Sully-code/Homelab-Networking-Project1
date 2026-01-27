@@ -262,6 +262,14 @@ This project demonstrates:
 
 ---
 
+## Project Change Log
+
+This project is being developed in phases. Each change folder will contain its own summary, diagrams, and validation screenshots as I iterate. 
+
+- [Change 1](Change_1/summary.md): Routed access expansion, VLAN refinement, DMZ stabilization, monitoring integration, and a full topology update.
+
+---
+
 ## End of README
 
 This README provides the high-level overview.  

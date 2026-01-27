@@ -1,0 +1,11 @@
+# eth1 = trunk (VLANs 20, 30)
+ovs-vsctl set port eth1 vlan_mode=trunk
+ovs-vsctl set port eth1 trunks=20,30
+
+# eth3 = access VLAN20
+ovs-vsctl set port eth3 vlan_mode=access
+ovs-vsctl set port eth3 tag=20
+
+# eth4 = access VLAN20
+ovs-vsctl set port eth4 vlan_mode=access
+ovs-vsctl set port eth4 tag=20
